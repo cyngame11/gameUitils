@@ -1,0 +1,9 @@
+import * as BezierMotion from "./BezierMotion.js";
+import * as BezierTool from "./BezierTool.js";
+import * as ButtonEffect from "./ButtonEffect.js";
+import * as UIBase from "./UIBase.js";
+import * as GameConst from "./GameConst.js";
+import * as UIConfig from "./UIConfig.js";
+import * as GameDataManager from "./GameDataManager.js";
+import * as GameManager from "./GameManager.js";
+import * as Main from "./Main.js";
